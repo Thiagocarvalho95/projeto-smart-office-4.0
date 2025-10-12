@@ -1,0 +1,15 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0b1020;
+  --card: #121a2f;
+}
+
+html, body {
+  height: 100%;
+  background: var(--bg);
+  color: #e6e9f2;
+}

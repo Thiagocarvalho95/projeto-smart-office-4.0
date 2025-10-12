@@ -1,0 +1,1 @@
+export default function AuthCard({title,children}){return(<div className="mx-auto max-w-md w-full rounded-2xl bg-white/5 border border-white/10 p-6 shadow"><h1 className="text-xl font-semibold mb-4">{title}</h1>{children}</div>);}

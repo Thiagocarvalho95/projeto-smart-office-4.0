@@ -1,0 +1,1 @@
+export default function Button({children,...props}){return(<button {...props} className="rounded-xl bg-white/10 px-4 py-2 hover:bg-white/20 transition disabled:opacity-50">{children}</button>);}
