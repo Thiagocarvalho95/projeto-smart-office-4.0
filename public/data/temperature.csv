@@ -1,0 +1,4 @@
+timestamp,room,occupancy,lumens,temperature
+2025-10-01 09:00:00,Alpha,12,320,23.2
+2025-10-01 09:05:00,Alpha,12,315,23.0
+2025-10-01 09:10:00,Alpha,13,318,23.1
